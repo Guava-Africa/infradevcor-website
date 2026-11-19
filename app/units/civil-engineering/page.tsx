@@ -47,11 +47,11 @@ export default function CivilEngineering() {
                     </div>
                     <div className="relative h-96 rounded-lg overflow-hidden shadow-xl">
                         <Image
-                            src="https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
-                            alt="Civil Engineering"
+                            src="/zoufountain/WhatsApp Image 2026-05-19 at 01.30.04 (1).webp"
+                            alt="Crew carrying out civil works at the Zimbabwe Open University fountain"
                             fill
                             className="object-cover"
-                            unoptimized={true}
+                            sizes="(min-width: 1280px) 600px, (min-width: 768px) 50vw, 100vw"
                         />
                     </div>
                 </div>

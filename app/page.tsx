@@ -41,7 +41,7 @@ export default function Home() {
       <div className="h-20"></div> {/* Spacer for fixed navbar */}
 
       {/* Hero Section */}
-      <section className="relative h-[60vh] w-full">
+      <section className="relative h-[60vh] w-full heritage-band">
         {/* <Image
           src="https://images.pexels.com/photos/5611713/pexels-photo-5611713.jpeg?_gl=1*338ymb*_ga*MTg3OTg2OTc1OC4xNzcyNjEyNjQ0*_ga_8JE65Q40S6*czE3NzI2MTI2NDMkbzEkZzEkdDE3NzI2MTM3MjIkajckbDAkaDA."
           alt="Construction site with crane"
@@ -153,11 +153,11 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="relative h-80 rounded-lg overflow-hidden">
               <Image
-                src="https://images.pexels.com/photos/159306/construction-site-build-construction-work-159306.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
-                alt="Modern office building"
+                src="/avonlea.png"
+                alt="Avonlea Extension Trust project site"
                 fill
+                sizes="(min-width: 1280px) 608px, (min-width: 768px) 50vw, 100vw"
                 className="object-cover"
-                unoptimized={true}
               />
             </div>
             <div>
@@ -198,6 +198,32 @@ export default function Home() {
                 </button>
               </Link>
             </div>
+          </div>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2">
+            <figure>
+              <div className="relative aspect-video overflow-hidden rounded-lg">
+                <Image
+                  src="/chitungwizasewer/WhatsApp Image 2026-05-19 at 01.30.35 (2).webp"
+                  alt="Crew working along an excavated sewer trench"
+                  fill
+                  sizes="(min-width: 1280px) 612px, (min-width: 640px) 50vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <figcaption className="mt-3 text-sm font-medium text-gray-700">Chitungwiza sewer rehabilitation</figcaption>
+            </figure>
+            <figure>
+              <div className="relative aspect-video overflow-hidden rounded-lg">
+                <Image
+                  src="/zoufountain/WhatsApp Image 2026-05-19 at 01.30.06 (1).webp"
+                  alt="Water flowing from the completed campus fountain"
+                  fill
+                  sizes="(min-width: 1280px) 612px, (min-width: 640px) 50vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <figcaption className="mt-3 text-sm font-medium text-gray-700">Zimbabwe Open University water fountain</figcaption>
+            </figure>
           </div>
         </div>
       </section>

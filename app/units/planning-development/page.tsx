@@ -47,11 +47,11 @@ export default function PlanningDevelopment() {
                     </div>
                     <div className="relative h-96 rounded-lg overflow-hidden shadow-xl">
                         <Image
-                            src="https://images.pexels.com/photos/186077/pexels-photo-186077.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
-                            alt="Urban Planning"
+                            src="/zoublockb/WhatsApp Image 2026-05-18 at 19.57.59 (2).webp"
+                            alt="Interior walkways at Zimbabwe Open University"
                             fill
                             className="object-cover"
-                            unoptimized={true}
+                            sizes="(min-width: 1280px) 600px, (min-width: 768px) 50vw, 100vw"
                         />
                     </div>
                 </div>

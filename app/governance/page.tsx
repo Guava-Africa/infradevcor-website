@@ -18,7 +18,7 @@ export default function CorporateGovernance() {
             <div className="h-20"></div>
 
             {/* Page Header */}
-            <section className="bg-linear-to-r from-blue-600 to-lime-600 text-white py-20 px-4 text-center">
+            <section className="bg-linear-to-r from-blue-600 to-lime-600 text-white py-20 px-4 text-center heritage-band">
                 <div className="max-w-3xl mx-auto">
                     <h1 className="text-4xl md:text-5xl font-bold mb-4">Corporate Governance</h1>
                     <p className="text-xl opacity-90">
@@ -33,17 +33,17 @@ export default function CorporateGovernance() {
                     <div>
                         <h2 className="text-3xl font-bold text-gray-800 mb-6">Our Commitment</h2>
                         <p className="text-gray-600 mb-6 leading-relaxed">
-                            Infradevcor is committed to the highest standards of corporate governance, 
+                            Infradevcor is committed to the highest standards of corporate governance,
                             ensuring transparency, accountability, and ethical business practices in all our operations.
                         </p>
                         <p className="text-gray-600 mb-6 leading-relaxed">
-                            Our company is managed by the <span className="font-semibold text-blue-600">AfriCapiti Board</span>, 
-                            a distinguished group of African industry leaders, infrastructure experts, and governance 
+                            Our company is managed by the <span className="font-semibold text-blue-600">Africapaciti Board</span>,
+                            a distinguished group of African industry leaders, infrastructure experts, and governance
                             professionals dedicated to driving sustainable growth across the continent.
                         </p>
                         <p className="text-gray-600 leading-relaxed">
-                            The board provides strategic oversight, ensures regulatory compliance, and champions 
-                            responsible business practices that create long-term value for our shareholders, 
+                            The board provides strategic oversight, ensures regulatory compliance, and champions
+                            responsible business practices that create long-term value for our shareholders,
                             employees, and communities we serve.
                         </p>
                     </div>

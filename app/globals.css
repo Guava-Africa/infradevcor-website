@@ -24,3 +24,30 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@layer components {
+  .heritage-band {
+    position: relative;
+  }
+
+  /* Chevron courses inspired by Zimbabwean dry-stone masonry. */
+  .heritage-band::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 1;
+    height: 8px;
+    pointer-events: none;
+    background:
+      linear-gradient(135deg, transparent 35%, #cf9768 35% 52%, transparent 52%) 0 0 / 16px 8px repeat-x,
+      linear-gradient(45deg, transparent 35%, #cf9768 35% 52%, transparent 52%) 8px 0 / 16px 8px repeat-x,
+      #26333c;
+    opacity: 0.74;
+  }
+
+  .heritage-band-top::after {
+    top: 0;
+    bottom: auto;
+  }
+}

@@ -71,7 +71,7 @@ export default function About() {
             <div className="h-20"></div>
 
             {/* Page Header */}
-            <section className="bg-linear-to-r from-blue-600 to-lime-600 text-white py-20 px-4 text-center">
+            <section className="bg-linear-to-r from-blue-600 to-lime-600 text-white py-20 px-4 text-center heritage-band">
                 <div className="max-w-3xl mx-auto">
                     <h1 className="text-4xl md:text-5xl font-bold mb-4">About Infradevcor</h1>
                     <p className="text-xl opacity-90">
@@ -102,14 +102,12 @@ export default function About() {
                         </p>
                     </div>
                     <div className="relative h-96 rounded-lg overflow-hidden shadow-xl">
-                        {/* PLACEHOLDER IMAGE - Replace with actual image */}
                         <Image
-                            src="https://placehold.co/1200x800/2c3e50/white?text=Construction+Team+Photo"
-                            alt="Construction team placeholder"
+                            src="/zimbabwe-civil-engineers-branded-v2.webp"
+                            alt="Illustration of Zimbabwean civil engineers reviewing plans at a construction site"
                             fill
+                            sizes="(min-width: 1280px) 600px, (min-width: 768px) 50vw, 100vw"
                             className="object-cover"
-                            unoptimized={true}
-
                         />
                     </div>
                 </div>

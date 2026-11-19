@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -9,8 +10,16 @@ export default function Contact() {
             <div className="h-20"></div>
 
             {/* Page Header */}
-            <section className="bg-blue-600 text-white py-20 px-4 text-center">
-                <div className="max-w-3xl mx-auto">
+            <section className="bg-blue-900 text-white py-20 px-4 text-center heritage-band">
+                <Image
+                    src="/zoublockb/WhatsApp Image 2026-05-18 at 19.57.59 (3).webp"
+                    alt=""
+                    fill
+                    sizes="100vw"
+                    className="object-cover"
+                />
+                <div className="absolute inset-0 bg-blue-950/80" />
+                <div className="relative max-w-3xl mx-auto">
                     <h1 className="text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
                     <p className="text-xl opacity-90">Get in touch with us for your construction needs</p>
                 </div>

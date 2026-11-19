@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -7,28 +8,32 @@ export default function Services() {
         {
             title: 'Residential Construction',
             description: 'Custom homes, renovations, extensions, and luxury residences tailored to your lifestyle.',
-            icon: '🏠',
+            image: '/avonlea.png',
+            imageAlt: 'Aerial view of a residential development',
             color: 'bg-blue-600',
             features: ['Custom Home Building', 'Home Renovations', 'Extensions', 'Luxury Finishes']
         },
         {
             title: 'Commercial Construction',
             description: 'Office buildings, retail spaces, restaurants, and commercial complexes.',
-            icon: '🏢',
+            image: '/zoublockb/WhatsApp Image 2026-05-18 at 19.57.59 (1).webp',
+            imageAlt: 'Brickwork and glazed walkways at Zimbabwe Open University',
             color: 'bg-lime-600',
             features: ['Office Buildings', 'Retail Spaces', 'Restaurants', 'Commercial Complexes']
         },
         {
             title: 'Sustainable Building',
             description: 'Eco-friendly construction with energy-efficient designs and green materials.',
-            icon: '🌱',
+            image: '/zoufountain/WhatsApp Image 2026-05-19 at 01.30.03 (1).webp',
+            imageAlt: 'Completed water fountain at Zimbabwe Open University',
             color: 'bg-blue-600',
             features: ['LEED Certification', 'Solar Integration', 'Green Materials', 'Energy Efficiency']
         },
         {
             title: 'Project Management',
             description: 'Comprehensive project oversight from planning to completion.',
-            icon: '📋',
+            image: '/chitungwizasewer/WhatsApp Image 2026-05-19 at 01.30.34.webp',
+            imageAlt: 'Construction crew at the Chitungwiza sewer works',
             color: 'bg-lime-600',
             features: ['Budget Management', 'Timeline Planning', 'Vendor Coordination', 'Quality Control']
         }
@@ -45,7 +50,7 @@ export default function Services() {
             <div className="h-20"></div>
 
             {/* Page Header */}
-            <section className="bg-blue-600 text-white py-20 px-4 text-center">
+            <section className="bg-blue-600 text-white py-20 px-4 text-center heritage-band">
                 <div className="max-w-3xl mx-auto">
                     <h1 className="text-4xl md:text-5xl font-bold mb-4">Our Services</h1>
                     <p className="text-xl opacity-90">Comprehensive construction solutions tailored to your needs</p>
@@ -58,9 +63,17 @@ export default function Services() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                     {mainServices.map((service, index) => (
                         <div key={index} className="bg-white rounded-lg shadow-lg overflow-hidden">
+                            <div className="relative aspect-[16/7]">
+                                <Image
+                                    src={service.image}
+                                    alt={service.imageAlt}
+                                    fill
+                                    sizes="(min-width: 1280px) 608px, (min-width: 768px) 50vw, 100vw"
+                                    className="object-cover"
+                                />
+                            </div>
                             <div className={`${service.color} h-2`}></div>
                             <div className="p-8">
-                                <div className="text-4xl mb-4">{service.icon}</div>
                                 <h3 className={`text-2xl font-bold mb-4 ${index % 2 === 0 ? 'text-blue-600' : 'text-lime-600'}`}>
                                     {service.title}
                                 </h3>

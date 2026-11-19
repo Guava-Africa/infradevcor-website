@@ -10,21 +10,24 @@ export default function Units() {
             title: 'Civil Engineering',
             slug: 'civil-engineering',
             description: 'Design, construction, and maintenance of infrastructure projects including roads, bridges, and large-scale structures.',
-            image: 'https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
+            image: '/chitungwizasewer/WhatsApp Image 2026-05-19 at 01.30.34 (1).webp',
+            imageAlt: 'Heavy equipment and concrete pipes at the Chitungwiza worksite',
             features: ['Road Construction', 'Bridge Engineering', 'Structural Design', 'Site Development']
         },
         {
             title: 'Sanitary Engineering',
             slug: 'sanitary-engineering',
             description: 'Water supply systems, wastewater treatment, and sanitation infrastructure for healthy communities.',
-            image: 'https://images.unsplash.com/photo-1533077162801-86490c593afb?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+            image: '/chitungwizasewer/WhatsApp Image 2026-05-19 at 01.30.34 (3).webp',
+            imageAlt: 'Sewer pipe laid in an excavated trench in Chitungwiza',
             features: ['Water Treatment', 'Sewage Systems', 'Drainage Solutions', 'Waste Management']
         },
         {
             title: 'Planning & Development',
             slug: 'planning-development',
             description: 'Urban planning, feasibility studies, and sustainable development strategies for future-ready communities.',
-            image: 'https://images.pexels.com/photos/186077/pexels-photo-186077.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
+            image: '/zoublockb/WhatsApp Image 2026-05-18 at 19.57.57.webp',
+            imageAlt: 'Courtyard between brick campus buildings at Zimbabwe Open University',
             features: ['Urban Planning', 'Feasibility Studies', 'Environmental Impact', 'Project Management']
         }
     ];
@@ -35,7 +38,7 @@ export default function Units() {
             <div className="h-20"></div>
 
             {/* Page Header */}
-            <section className="bg-linear-to-r from-blue-600 to-lime-600 text-white py-20 px-4 text-center">
+            <section className="bg-linear-to-r from-blue-600 to-lime-600 text-white py-20 px-4 text-center heritage-band">
                 <div className="max-w-3xl mx-auto">
                     <h1 className="text-4xl md:text-5xl font-bold mb-4">Our Units</h1>
                     <p className="text-xl opacity-90">
@@ -53,10 +56,10 @@ export default function Units() {
                                 <div className="relative h-64 overflow-hidden">
                                     <Image
                                         src={unit.image}
-                                        alt={unit.title}
+                                        alt={unit.imageAlt}
                                         fill
                                         className="object-cover group-hover:scale-110 transition-transform duration-500"
-                                        unoptimized={true}
+                                        sizes="(min-width: 1280px) 395px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                                     />
                                     <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-300"></div>
                                     <div className="absolute bottom-4 left-4 text-white">

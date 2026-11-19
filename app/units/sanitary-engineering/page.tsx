@@ -47,11 +47,11 @@ export default function SanitaryEngineering() {
                     </div>
                     <div className="relative h-96 rounded-lg overflow-hidden shadow-xl">
                         <Image
-                            src="https://images.unsplash.com/photo-1533077162801-86490c593afb?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                            alt="Sanitary Engineering"
+                            src="/chitungwizasewer/WhatsApp Image 2026-05-19 at 01.30.35 (1).webp"
+                            alt="Workers positioning a pipe at the Chitungwiza sewer rehabilitation site"
                             fill
                             className="object-cover"
-                            unoptimized={true}
+                            sizes="(min-width: 1280px) 600px, (min-width: 768px) 50vw, 100vw"
                         />
                     </div>
                 </div>
