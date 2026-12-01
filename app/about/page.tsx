@@ -2,6 +2,15 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import { HardHat, Droplets } from 'lucide-react';
+import generalManagerPortrait from '@/public/general-manager.png';
+
+const generalManagerName = 'Tendai Mapira';
+
+const engineeringHeads = [
+    { name: 'Prayer Gavhanga', title: 'Head of Civil Engineering', icon: HardHat },
+    { name: 'Nyasha Chirambaguhwa', title: 'Head of Sanitary Engineering', icon: Droplets },
+];
 
 export default function About() {
     const values = [
@@ -19,50 +28,7 @@ export default function About() {
             message: '"At Infradevcor, we believe that infrastructure is the backbone of African progress. Our commitment to excellence, integrity, and innovation drives us to build not just structures, but lasting relationships with our clients and communities across the continent. As we embark on this journey, I am confident that our dedicated team will set new benchmarks in the construction industry, delivering projects that stand the test of time while contributing to sustainable development across Africa."',
             // PLACEHOLDER IMAGE - Replace with actual image
             image: 'Mrs Duduzile Ngwenya.jpeg',
-        },
-        gm: {
-            name: 'Thabo Sithole',
-            title: 'General Manager',
-            role: 'General Manager - Operations',
-            experience: '22+ years',
-            // PLACEHOLDER IMAGE - Replace with actual image
-            image: 'https://placehold.co/800x800/2c3e50/white?text=GM+Photo',
-            bio: 'Leading overall operations with expertise in large-scale infrastructure projects across East and West Africa'
-        },
-        managers: [
-            {
-                name: 'Amina Diallo',
-                role: 'Project Manager',
-                experience: '12+ years',
-                // PLACEHOLDER IMAGE - Replace with actual image
-                image: 'https://placehold.co/800x800/34495e/white?text=Amina+Diallo',
-                specialization: 'Road & Highway Projects'
-            },
-            {
-                name: 'Musa Keita',
-                role: 'Site Manager',
-                experience: '10+ years',
-                // PLACEHOLDER IMAGE - Replace with actual image
-                image: 'https://placehold.co/800x800/2c3e50/white?text=Musa+Keita',
-                specialization: 'Water Management'
-            },
-            {
-                name: 'Zanele Ndlovu',
-                role: 'Safety Manager',
-                experience: '8+ years',
-                // PLACEHOLDER IMAGE - Replace with actual image
-                image: 'https://placehold.co/800x800/34495e/white?text=Zanele+Ndlovu',
-                specialization: 'HSE & Compliance'
-            },
-            {
-                name: 'Oluwaseun Adebayo',
-                role: 'Quality Manager',
-                experience: '11+ years',
-                // PLACEHOLDER IMAGE - Replace with actual image
-                image: 'https://placehold.co/800x800/2c3e50/white?text=Oluwaseun+Adebayo',
-                specialization: 'Quality Assurance'
-            }
-        ]
+        }
     };
 
     return (
@@ -143,55 +109,35 @@ export default function About() {
                 </div>
             </section>
 
-            {/* General Manager Section */}
-            <section className="pt-20 pb-10 bg-white">
-                <div className="max-w-6xl mx-auto px-4">
+            <section className="py-20 bg-white">
+                <div className="max-w-4xl mx-auto px-4">
                     <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Leadership Team</h2>
-                    <div className="max-w-3xl mx-auto bg-gradient-to-r from-blue-50 to-lime-50 rounded-2xl shadow-lg overflow-hidden">
-                        <div className="grid md:grid-cols-2 gap-8 p-8 items-center">
-                            <div className="relative h-80 rounded-xl overflow-hidden">
-                                <Image
-                                    src={leadershipTeam.gm.image}
-                                    alt={leadershipTeam.gm.name}
-                                    fill
-                                    className="object-cover"
-                                    unoptimized={true}
-                                />
-                            </div>
-                            <div>
-                                <h3 className="text-2xl font-bold text-gray-800 mb-2">{leadershipTeam.gm.name}</h3>
-                                <p className="text-lime-600 font-semibold text-lg mb-2">{leadershipTeam.gm.title}</p>
-                                <p className="text-blue-600 mb-3">{leadershipTeam.gm.experience} experience</p>
-                                <p className="text-gray-600 leading-relaxed">{leadershipTeam.gm.bio}</p>
-                            </div>
+                    <article className="heritage-band overflow-hidden rounded-2xl bg-blue-950 text-white shadow-lg sm:grid sm:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]">
+                        <div className="relative aspect-[490/466] bg-blue-900">
+                            <Image
+                                src={generalManagerPortrait}
+                                alt=""
+                                fill
+                                sizes="(min-width: 896px) 346px, (min-width: 640px) 40vw, 100vw"
+                                className="object-cover"
+                            />
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* Managers Section */}
-            <section className="py-10 bg-white">
-                <div className="max-w-7xl mx-auto px-4">
-                    <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Our Management Team</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                        {leadershipTeam.managers.map((manager, index) => (
-                            <div key={index} className="bg-stone-50 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group">
-                                <div className="relative h-64 overflow-hidden">
-                                    <Image
-                                        src={manager.image}
-                                        alt={manager.name}
-                                        fill
-                                        className="object-cover group-hover:scale-110 transition duration-500"
-                                        unoptimized={true}
-                                    />
+                        <div className="flex flex-col justify-center gap-2 p-8 sm:p-10">
+                            <p className="font-semibold text-lime-300">General Manager</p>
+                            <h3 className="text-3xl font-bold md:text-4xl">{generalManagerName}</h3>
+                        </div>
+                    </article>
+                    <div className="mt-6 grid gap-6 sm:grid-cols-2">
+                        {engineeringHeads.map(({ name, title, icon: Icon }) => (
+                            <article key={title} className="flex items-start gap-4 rounded-2xl border border-stone-200 bg-stone-50 p-6 shadow-sm">
+                                <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-blue-100 text-blue-800">
+                                    <Icon aria-hidden="true" className="size-6" />
+                                </span>
+                                <div>
+                                    <p className="font-semibold text-blue-800">{title}</p>
+                                    <h3 className="mt-1 text-xl font-bold text-gray-900">{name || 'Name to be added'}</h3>
                                 </div>
-                                <div className="p-6">
-                                    <h3 className="text-xl font-bold text-gray-800 mb-1">{manager.name}</h3>
-                                    <p className="text-lime-600 font-semibold mb-2">{manager.role}</p>
-                                    <p className="text-blue-600 text-sm mb-2">{manager.specialization}</p>
-                                    <p className="text-gray-500 text-sm">{manager.experience} experience</p>
-                                </div>
-                            </div>
+                            </article>
                         ))}
                     </div>
                 </div>
