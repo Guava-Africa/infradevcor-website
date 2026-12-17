@@ -15,6 +15,16 @@ export default function About() {
         { title: 'Sustainability', icon: '🌱', color: 'text-lime-600', description: 'Committing to environmental stewardship in all our projects.' },
     ];
 
+    const leadershipTeam = {
+        chairman: {
+            name: 'Mrs. Duduzile Shinya',
+            title: 'Chairperson',
+            message: '"At Infradevcor, we believe that infrastructure is the backbone of African progress. Our commitment to excellence, integrity, and innovation drives us to build not just structures, but lasting relationships with our clients and communities across the continent. As we embark on this journey, I am confident that our dedicated team will set new benchmarks in the construction industry, delivering projects that stand the test of time while contributing to sustainable development across Africa."',
+            // PLACEHOLDER IMAGE - Replace with actual image
+            image: 'Mrs Duduzile Ngwenya.jpeg',
+        }
+    };
+
     return (
         <main className="min-h-screen bg-stone-50">
             <Navbar />
@@ -63,7 +73,37 @@ export default function About() {
                 </div>
             </section>
 
-            <section className="py-20 bg-white scroll-mt-20" id="team">
+            {/* Chairman's Message */}
+            <section className="py-20 scroll-mt-20 bg-linear-to-br from-blue-50 to-stone-100" id="team">
+                <div className="max-w-6xl mx-auto px-4">
+                    <div className="grid md:grid-cols-2 gap-12 items-center">
+                        <div className="flex flex-col items-center">
+                            <div className="relative w-full max-w-md h-[500px] rounded-2xl overflow-hidden border-4 border-lime-600 shadow-xl">
+                                <Image
+                                    src={`/${leadershipTeam.chairman.image}`}
+                                    alt={leadershipTeam.chairman.name}
+                                    fill
+                                    className="object-cover object-top"
+                                    unoptimized={true}
+                                />
+                            </div>
+                            <div className="text-center mt-6">
+                                <h3 className="text-2xl font-bold text-gray-800">{leadershipTeam.chairman.name}</h3>
+                                <p className="text-lime-600 font-semibold text-lg">{leadershipTeam.chairman.title}</p>
+                            </div>
+                        </div>
+                        <div className="bg-white rounded-2xl shadow-xl p-8 md:p-10 relative">
+                            <div className="absolute -top-4 left-8 text-6xl text-lime-600 opacity-20">"</div>
+                            <p className="text-xl md:text-2xl text-gray-700 leading-relaxed italic relative z-10">
+                                {leadershipTeam.chairman.message}
+                            </p>
+                            <div className="absolute -bottom-4 right-8 text-6xl text-lime-600 opacity-20">"</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section className="py-20 bg-white">
                 <div className="max-w-4xl mx-auto px-4">
                     <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Leadership Team</h2>
                     <article className="heritage-band overflow-hidden rounded-2xl bg-blue-950 text-white shadow-lg sm:grid sm:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]">
