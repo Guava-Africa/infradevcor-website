@@ -29,6 +29,7 @@ export default function Navbar() {
 
     const aboutDropdownLinks = [
         { href: '/about#team', label: 'Our Team' },
+        { href: '/board', label: 'The Board' },
         { href: '/governance', label: 'Corporate Governance' }
     ];
 

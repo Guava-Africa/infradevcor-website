@@ -2,15 +2,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import { HardHat, Droplets } from 'lucide-react';
 import generalManagerPortrait from '@/public/general-manager.png';
 
 const generalManagerName = 'Tendai Mapira';
-
-const engineeringHeads = [
-    { name: 'Prayer Gavhanga', title: 'Head of Civil Engineering', icon: HardHat },
-    { name: 'Nyasha Chirambaguhwa', title: 'Head of Sanitary Engineering', icon: Droplets },
-];
 
 export default function About() {
     const values = [
@@ -20,16 +14,6 @@ export default function About() {
         { title: 'Innovation', icon: '💡', color: 'text-blue-600', description: ' Embracing new technologies and methods to improve efficiency and outcomes.' },
         { title: 'Sustainability', icon: '🌱', color: 'text-lime-600', description: 'Committing to environmental stewardship in all our projects.' },
     ];
-
-    const leadershipTeam = {
-        chairman: {
-            name: 'Mrs. Duduzile Shinya',
-            title: 'Chairperson',
-            message: '"At Infradevcor, we believe that infrastructure is the backbone of African progress. Our commitment to excellence, integrity, and innovation drives us to build not just structures, but lasting relationships with our clients and communities across the continent. As we embark on this journey, I am confident that our dedicated team will set new benchmarks in the construction industry, delivering projects that stand the test of time while contributing to sustainable development across Africa."',
-            // PLACEHOLDER IMAGE - Replace with actual image
-            image: 'Mrs Duduzile Ngwenya.jpeg',
-        }
-    };
 
     return (
         <main className="min-h-screen bg-stone-50">
@@ -79,37 +63,7 @@ export default function About() {
                 </div>
             </section>
 
-            {/* Chairman's Message */}
-            <section className="py-20 bg-linear-to-br from-blue-50 to-stone-100" id="team">
-                <div className="max-w-6xl mx-auto px-4">
-                    <div className="grid md:grid-cols-2 gap-12 items-center">
-                        <div className="flex flex-col items-center">
-                            <div className="relative w-full max-w-md h-[500px] rounded-2xl overflow-hidden border-4 border-lime-600 shadow-xl">
-                                <Image
-                                    src={leadershipTeam.chairman.image}
-                                    alt={leadershipTeam.chairman.name}
-                                    fill
-                                    className="object-cover object-top"
-                                    unoptimized={true}
-                                />
-                            </div>
-                            <div className="text-center mt-6">
-                                <h3 className="text-2xl font-bold text-gray-800">{leadershipTeam.chairman.name}</h3>
-                                <p className="text-lime-600 font-semibold text-lg">{leadershipTeam.chairman.title}</p>
-                            </div>
-                        </div>
-                        <div className="bg-white rounded-2xl shadow-xl p-8 md:p-10 relative">
-                            <div className="absolute -top-4 left-8 text-6xl text-lime-600 opacity-20">"</div>
-                            <p className="text-xl md:text-2xl text-gray-700 leading-relaxed italic relative z-10">
-                                {leadershipTeam.chairman.message}
-                            </p>
-                            <div className="absolute -bottom-4 right-8 text-6xl text-lime-600 opacity-20">"</div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section className="py-20 bg-white">
+            <section className="py-20 bg-white scroll-mt-20" id="team">
                 <div className="max-w-4xl mx-auto px-4">
                     <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Leadership Team</h2>
                     <article className="heritage-band overflow-hidden rounded-2xl bg-blue-950 text-white shadow-lg sm:grid sm:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]">
@@ -127,19 +81,6 @@ export default function About() {
                             <h3 className="text-3xl font-bold md:text-4xl">{generalManagerName}</h3>
                         </div>
                     </article>
-                    <div className="mt-6 grid gap-6 sm:grid-cols-2">
-                        {engineeringHeads.map(({ name, title, icon: Icon }) => (
-                            <article key={title} className="flex items-start gap-4 rounded-2xl border border-stone-200 bg-stone-50 p-6 shadow-sm">
-                                <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-blue-100 text-blue-800">
-                                    <Icon aria-hidden="true" className="size-6" />
-                                </span>
-                                <div>
-                                    <p className="font-semibold text-blue-800">{title}</p>
-                                    <h3 className="mt-1 text-xl font-bold text-gray-900">{name || 'Name to be added'}</h3>
-                                </div>
-                            </article>
-                        ))}
-                    </div>
                 </div>
             </section>
 
